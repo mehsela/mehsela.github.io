@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.alperselim.bilgiduellosu",
+      "sha256_cert_fingerprints": [
+        "36:1C:E3:46:61:88:72:59:E3:91:48:5B:C2:58:C5:36:E3:25:43:D9:0E:E6:D4:C9:FB:5B:24:F0:0B:5A:29:F8"
+      ]
+    }
+  }
+]
