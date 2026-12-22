@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Sayı Ustası">
+<meta property="og:description" content="Can you beat my score?">
+<title>Sayı Ustası</title>
+<noscript><meta http-equiv="refresh" content="0;url=https://play.google.com/store/apps/details?id=com.mehselam.sayustas"></noscript>
+</head>
+<body>
+<a id="store" href="https://play.google.com/store/apps/details?id=com.mehselam.sayustas">Sayı Ustası · Google Play</a>
+<script>
+(() => {
+  "use strict";
+  const input = new URLSearchParams(window.location.search);
+  const dest = new URL("https://play.google.com/store/apps/details");
+  dest.searchParams.set("id", "com.mehselam.sayustas");
+  const challenge = input.get("challenge") || "";
+  const ref = (input.get("ref") || "").toUpperCase();
+  const lang = (input.get("lang") || "").toLowerCase();
+  const attribution = new URLSearchParams();
+  if (/^[A-Za-z0-9._~-]{8,128}$/.test(challenge)) attribution.set("challenge", challenge);
+  if (/^[A-Z2-9]{8,12}$/.test(ref)) attribution.set("ref", ref);
+  if (/^(tr|en|de|fr|es|ar|pt|id)$/.test(lang)) attribution.set("lang", lang);
+  if (attribution.toString()) dest.searchParams.set("referrer", attribution.toString());
+  document.getElementById("store").href = dest.href;
+  window.location.replace(dest.href);
+})();
+</script>
+</body>
+</html>
